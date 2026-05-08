@@ -1,4 +1,4 @@
-# HubSpot Outbound System (Apollo + Instantly)
+# HubSpot Outbound System (Apollo + Instantly) for a SaaS Company
 
 ## 📌 Overview
 
@@ -34,6 +34,8 @@ End-to-end outbound system setup integrated with CRM for scalable lead generatio
 ## 🔄 System Flow
 
 Apollo → Instantly → Email Outreach → HubSpot → Pipeline → Conversion
+
+https://docs.google.com/document/d/1vPn12wScD8pUeMNb-la_n4vmn0-d26ed/edit?usp=drive_link&ouid=103276224743358512078&rtpof=true&sd=true
 
 ---
 
