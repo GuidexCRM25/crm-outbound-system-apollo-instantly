@@ -1,4 +1,4 @@
-# CRM Outbound System (Apollo + Instantly)
+# HubSpot Outbound System (Apollo + Instantly)
 
 ## 📌 Overview
 
