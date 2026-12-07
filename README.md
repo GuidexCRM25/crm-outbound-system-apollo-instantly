@@ -1,57 +1,71 @@
-# HubSpot Outbound System (Apollo + Instantly) for a SaaS Company
+<div align="center">
 
-## 📌 Overview
+<a href="https://guidexcrm.com"><img src="https://img.shields.io/badge/GuidexCRM-Solutions-0b1f3a?style=for-the-badge" alt="GuidexCRM Solutions"></a>
 
-End-to-end outbound system setup integrated with CRM for scalable lead generation.
+# HubSpot Outbound Engine with Apollo + Instantly
 
----
+**SaaS company · HubSpot built from scratch with an outbound system feeding the pipeline**
 
-## 🚧 Problem
+![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white) ![Apollo](https://img.shields.io/badge/Apollo-6E44FF?style=flat-square) ![Instantly](https://img.shields.io/badge/Instantly-2563EB?style=flat-square)
+
+</div>
+
+| 📋 Project snapshot | |
+|---|---|
+| **Industry** | SaaS (online inventory management) |
+| **Platform** | HubSpot Sales Hub Pro, Apollo, Instantly |
+| **Scope** | CRM build, outbound setup, tracking workflows |
+| **Headline result** | A repeatable outbound system with every reply tracked in HubSpot |
+
+[![Process document](https://img.shields.io/badge/Process%20document-4285F4?style=for-the-badge&logo=googledocs&logoColor=white)](https://docs.google.com/document/d/1vPn12wScD8pUeMNb-la_n4vmn0-d26ed/edit?usp=drive_link)
+
+## 🚧 The challenge
 
 - No structured outreach system
 - No pipeline tracking
-- Disconnected lead generation
+- Lead generation disconnected from the CRM
 
----
+## ⚙️ What we built
 
-## ⚙️ Solution
+**CRM setup**
+- HubSpot built from scratch
+- Pipelines designed around the sales motion
+- Custom properties for outbound data
 
-### CRM Setup
-- Built HubSpot from scratch
-- Designed pipelines
-- Created custom properties
-
-### Outbound System
+**Outbound system**
 - Apollo for lead sourcing
 - Instantly for email campaigns
 
-### Automation
-- Lead tracking
+**Automation**
+- Lead and reply tracking in HubSpot
 - Follow-up workflows
 
----
+## 🔄 How it flows
 
-## 🔄 System Flow
+```mermaid
+flowchart LR
+A[Apollo lead sourcing]:::g --> B[Instantly campaigns]:::g --> C[Replies]:::g --> D[HubSpot contact + deal]:::g --> E[Follow-up workflow]:::g --> F[Closed won]:::g
+classDef g fill:#0b1f3a,stroke:#FF7A59,color:#fff;
+```
 
-Apollo → Instantly → Email Outreach → HubSpot → Pipeline → Conversion
-<img width="440" height="110" alt="image" src="https://github.com/user-attachments/assets/6bc3502a-8a5a-4c66-82bd-59a25b984569" />
+## 🚀 Results
 
-
-https://docs.google.com/document/d/1vPn12wScD8pUeMNb-la_n4vmn0-d26ed/edit?usp=drive_link&ouid=103276224743358512078&rtpof=true&sd=true
-
----
-
-## 🧠 Tech Stack
-
-- HubSpot
-- Apollo
-- Instantly
-- Automation Workflows
+- ✅ Scalable outbound system
+- ✅ Structured, trackable pipeline
+- ✅ Better lead tracking from first email to deal
 
 ---
 
-## 🚀 Outcome
+<div align="center">
 
-- Scalable outbound system
-- Structured pipeline
-- Improved lead tracking
+### Need a system like this?
+
+We build, clean up and automate CRMs for teams in the US, UK, Australia, Europe and India.
+
+[![Book a Strategy Call](https://img.shields.io/badge/Book%20a%20Strategy%20Call-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)](https://guidexcrm.com)
+[![Website](https://img.shields.io/badge/guidexcrm.com-0b1f3a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://guidexcrm.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/guidexcrm-solutions/)
+
+<sub>Built by <a href="https://github.com/GuidexCRM25">GuidexCRM Solutions</a> · Client names are kept confidential</sub>
+
+</div>
